@@ -1,6 +1,10 @@
 Welcome to the lemik.github.io wiki!
 
+# Update gems
 
+bundle install
+
+# install 
 jekyll build
 The current folder will be generated into ./_site
 jekyll build --destination <destination>
